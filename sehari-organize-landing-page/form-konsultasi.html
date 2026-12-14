@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="assets/img/logo.jpg" />
+    <title>Form Konsultasi — Sehari Organize</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body data-page="konsultasi">
+
+    <!-- Header bersama: components/header.js (navbar + sidebar mobile) -->
+    <div data-component="header"></div>
+
+    <main>
+<!-- ================= FORM KONSULTASI (HALAMAN SENDIRI) ================= -->
+      <div class="view active" id="view-konsultasi">
+        <div class="wrap">
+          <section class="page-top">
+            <div class="consult-wrap">
+              <div class="sect-head">
+                <span class="eyebrow">Form Konsultasi</span>
+                <h2>Ceritakan <em>acaramu</em></h2>
+                <p id="consultIntro">Isi form ini sebisanya dulu, lalu kirim ke admin lewat WhatsApp — isianmu otomatis tersusun jadi pesan chat.</p>
+              </div>
+              <div class="panel">
+                <h3>Form konsultasi</h3>
+                <p class="small muted" style="margin-top:4px" id="consultSub">Tanggal yang kamu pilih di halaman Cek Tanggal otomatis terbawa ke form ini.</p>
+                <form id="consultForm">
+                  <label class="flabel" id="lbl-fNama" for="fNama">Nama calon pengantin</label>
+                  <input type="text" id="fNama" placeholder="cth. Nama kamu &amp; pasangan" required />
+                  <label class="flabel" id="lbl-fWa" for="fWa">Nomor WhatsApp</label>
+                  <input type="tel" id="fWa" placeholder="cth. 0812xxxxxxx" required />
+                  <label class="flabel" id="lbl-fTanggal" for="fTanggal">Tanggal acara</label>
+                  <input type="date" id="fTanggal" />
+                  <label class="flabel" id="lbl-fVenue" for="fVenue">Venue / kota</label>
+                  <input type="text" id="fVenue" placeholder="cth. Novotel Pontianak" />
+                  <label class="flabel" id="lbl-fTamu" for="fTamu">Perkiraan jumlah tamu</label>
+                  <input type="number" id="fTamu" min="50" step="50" placeholder="cth. 800" />
+                  <label class="flabel" id="lbl-fPaket" for="fPaket">Paket yang diminati</label>
+                  <select id="fPaket">
+                    <option>All In Package</option>
+                    <option>Planner</option>
+                    <option>On The Day</option>
+                    <option>Bride Assistant</option>
+                    <option>Runner</option>
+                    <option>Belum tahu, minta saran</option>
+                  </select>
+                                    <label class="flabel" id="lbl-fCatatan" for="fCatatan">Catatan</label>
+                  <textarea id="fCatatan" placeholder="Ceritakan kebutuhanmu, tema acara, atau pertanyaan lain"></textarea>
+                  <div class="btnrow">
+                    <button type="submit" class="btn btn-bronze">Kirim via WhatsApp</button>
+                    <a class="btn btn-ghost" href="cek-tanggal.html">Cek tanggal dulu</a>
+                  </div>
+                </form>
+                <div class="result-box result-ok" id="consultSuccess"></div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer bersama: components/footer.js — ubah footer cukup di file itu -->
+    <div data-component="footer"></div>
+
+    <!-- Modal layanan, lightbox, toast: components/overlays.js -->
+    <div data-component="overlays"></div>
+
+    <script src="components/header.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="components/overlays.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

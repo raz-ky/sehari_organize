@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="assets/img/logo.jpg" />
+    <title>Sehari Organize — Wedding Organizer Pontianak</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body data-page="home">
+
+    <!-- Header bersama: components/header.js (navbar + sidebar mobile) -->
+    <div data-component="header"></div>
+
+    <main>
+<!-- ================= BERANDA ================= -->
+      <div class="view active" id="view-home">
+        <div class="wrap">
+          <div class="hero" id="hero">
+            <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+            <div class="hero-inner">
+              <img class="hero-logo hero-anim d1" src="assets/img/logo.jpg" alt="Logo Sehari Organize" />
+              <h1 class="hero-anim d3">Sehari Tanpa Ribet</h1>
+              <p class="lead hero-anim d4">Wedding organizer Pontianak, dari persiapan sampai hari H, supaya kamu tinggal menikmati momennya.</p>
+              <button class="scroll-cue" id="scrollCue" aria-label="Gulir ke bawah untuk melihat layanan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <section>
+            <div class="sect-head rv">
+              <span class="eyebrow">Layanan</span>
+              <h2>Layanan untuk <em>harimu</em></h2>
+              <p>Tiga layanan utama kami. Klik kartunya untuk melihat rincian isi layanan, gambaran fasilitas, dan untuk siapa layanan itu cocok. Promo All In Rp57,5 jt untuk 1.000 tamu sedang berjalan, tanyakan saat konsultasi.</p>
+            </div>
+            <div class="svc-grid" id="home-services" data-plx-el="8"></div>
+          </section>
+
+          <section class="band band-beige" style="padding-top:0; padding-bottom:0">
+           <div class="flow-pin-wrap" id="flowPinWrap"><div class="flow-pin-sticky">
+            <div class="sect-head rv" style="text-align:center; margin-left:auto; margin-right:auto">
+              <span class="eyebrow">Cara Kerja</span>
+              <h2 class="flow-title">Dari <span class="cherry">konsultasi</span> sampai hari <span class="cherry">H</span></h2>
+              <p>Geser atau klik tiap langkahnya — begini alur tim kami bekerja untuk acaramu.</p>
+            </div>
+            <div class="flow3d rv" id="flow3d">
+              <div class="flow-stage" id="flowStage" data-plx-el="6" aria-label="Animasi 3D alur kerja Sehari Organize">
+                <article class="flow-card" data-flow="0" tabindex="0" role="button" aria-label="Langkah 1: Konsultasi dan cek tanggal">
+                  <span class="flow-ring" aria-hidden="true"></span>
+                  <span class="flow-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></span>
+                  <span class="flow-num">Langkah 01</span>
+                  <h3>Konsultasi &amp; Cek Tanggal</h3>
+                  <p>Ceritakan tanggal dan venue — kami cek masih kosong untukmu.</p>
+                </article>
+                <article class="flow-card" data-flow="1" tabindex="0" role="button" aria-label="Langkah 2: Persiapan vendor, crew, dan rundown">
+                  <span class="flow-ring" aria-hidden="true"></span>
+                  <span class="flow-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="4" width="14" height="18" rx="2"/><path d="M9 4a3 3 0 0 1 6 0"/><path d="m9 13 2 2 4-4M9 19h6"/></svg></span>
+                  <span class="flow-num">Langkah 02</span>
+                  <h3>Persiapan Vendor, Crew &amp; Rundown</h3>
+                  <p>Vendor dibooking, crew ditugaskan, rundown disusun rapi.</p>
+                </article>
+                <article class="flow-card" data-flow="2" tabindex="0" role="button" aria-label="Langkah 3: Hari H didampingi tim">
+                  <span class="flow-ring" aria-hidden="true"></span>
+                  <span class="flow-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span>
+                  <span class="flow-num">Langkah 03</span>
+                  <h3>Hari H Didampingi</h3>
+                  <p>Tim mendampingi dari makeup sampai acara selesai.</p>
+                </article>
+                <article class="flow-card" data-flow="3" tabindex="0" role="button" aria-label="Langkah 4: Selesai dan pelunasan">
+                  <span class="flow-ring" aria-hidden="true"></span>
+                  <span class="flow-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.6-5"/></svg></span>
+                  <span class="flow-num">Langkah 04</span>
+                  <h3>Selesai &amp; Pelunasan</h3>
+                  <p>Semua pembayaran ditutup rapi, tanpa sisa menggantung.</p>
+                </article>
+              </div>
+              <div class="flow-controls">
+                <button class="folio-arrow" id="flowPrev" aria-label="Langkah sebelumnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg></button>
+                <div class="folio-dots" id="flowDots" aria-label="Posisi langkah cara kerja"></div>
+                <button class="folio-arrow" id="flowNext" aria-label="Langkah berikutnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></button>
+              </div>
+              <p class="flow-caption" id="flowCaption">Langkah 1 dari 4 — Konsultasi &amp; Cek Tanggal</p>
+              <div class="flow-progress" aria-hidden="true"><i id="flowProgressFill"></i></div>
+              <p class="small muted" style="text-align:center; margin-top:10px">Terus gulir ke bawah — langkah berikutnya tampil mengikuti guliranmu, setelah langkah terakhir halaman lanjut ke bawah.</p>
+            </div>
+           </div></div>
+          </section>
+
+          <section class="band band-dark" style="padding-top:56px">
+            <div class="sect-head rv">
+              <span class="eyebrow">Galeri</span>
+              <h2>Sehari bersama <em>mereka</em></h2>
+              <p>Pasangan-pasangan yang pernah merayakan harinya bersama kami, di venue pilihan mereka. Geser untuk melihat, ketuk foto untuk memperbesar.</p>
+            </div>
+            <div class="folio-shell rv" data-plx-el="10">
+              <div class="folio-grid" id="home-folio"></div>
+              <button class="folio-arrow folio-edge folio-prev" id="folioPrev" aria-label="Portofolio sebelumnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg></button>
+              <button class="folio-arrow folio-edge folio-next" id="folioNext" aria-label="Portofolio berikutnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></button>
+            </div>
+            <div class="folio-dots-wrap rv">
+              <div class="folio-dots" id="folioDots" role="tablist" aria-label="Posisi galeri portofolio"></div>
+            </div>
+            <div class="home-gallery-cta rv">
+              <a class="btn btn-bronze" href="galeri.html">Lihat semua galeri</a>
+            </div>
+          </section>
+
+          <section class="contact-section" style="padding-top:0">
+            <div class="sect-head rv">
+              <span class="eyebrow">Kontak</span>
+              <h2>Hubungi <em>kami</em></h2>
+              <p>Tanya paket, cek tanggal, atau sekadar konsultasi dulu — hubungi kami lewat kanal resmi berikut.</p>
+            </div>
+            <h2 class="contact-mobile-title">Hubungi <em>kami</em></h2>
+            <div class="contact-one rv">
+              <div class="co-main">
+                <span class="eyebrow">Kontak &amp; Sosmed</span>
+                <h3>Satu pintu untuk semua pertanyaanmu</h3>
+                <p class="muted">Tanya paket, cek tanggal, atau lihat dulu acara-acara terbaru kami — semua kanal resmi Sehari Organize ada di kartu ini.</p>
+                <p class="co-loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span><b>Pontianak, Kalimantan Barat</b><br /><span class="small muted">Melayani Pontianak dan sekitarnya, termasuk Sungai Pinyuh.</span></span></p>
+              </div>
+              <div class="co-rows" data-plx-el="14">
+                <a class="co-row" href="https://wa.me/6285167557525?text=Halo%20Sehari%20Organize%2C%20saya%20mau%20konsultasi%20paket%20pernikahan." target="_blank" rel="noopener">
+                  <span class="c-ic" style="background:var(--okbg); color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+                  <span class="co-txt"><b>WhatsApp</b><span>+62 851-6755-7525 — chat admin langsung</span></span>
+                  <svg class="co-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </a>
+                <a class="co-row" href="https://www.instagram.com/sehariorganize/" target="_blank" rel="noopener">
+                  <span class="c-ic" style="background:var(--blush); color:var(--bronze2)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></span>
+                  <span class="co-txt"><b>Instagram</b><span>@sehariorganize — portofolio &amp; promo terbaru</span></span>
+                  <svg class="co-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </a>
+                <a class="co-row" href="https://www.threads.net/@sehariorganize" target="_blank" rel="noopener">
+                  <span class="c-ic" style="background:var(--goldsoft); color:var(--bronze2)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M16 12a5 5 0 1 1 2.6-4.4M12 2a10 10 0 1 0 10 10"/></svg></span>
+                  <span class="co-txt"><b>Threads</b><span>@sehariorganize — cerita di balik acara kami</span></span>
+                  <svg class="co-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </a>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer bersama: components/footer.js — ubah footer cukup di file itu -->
+    <div data-component="footer"></div>
+
+    <!-- Modal layanan, lightbox, toast: components/overlays.js -->
+    <div data-component="overlays"></div>
+
+    <script src="components/header.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="components/overlays.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

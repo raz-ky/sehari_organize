@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="assets/img/logo.jpg" />
+    <title>Cek Tanggal — Sehari Organize</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body data-page="tanggal">
+
+    <!-- Header bersama: components/header.js (navbar + sidebar mobile) -->
+    <div data-component="header"></div>
+
+    <main>
+<!-- ================= CEK TANGGAL (SEMUA CENTER) ================= -->
+      <div class="view active" id="view-tanggal">
+        <div class="wrap">
+          <section class="page-top">
+            <div class="center-wrap">
+              <div class="sect-head">
+                <span class="eyebrow">Ketersediaan</span>
+                <h2>Cek tanggal <em>acara</em></h2>
+                <p>Pilih tanggal rencanamu. Kalau masih kosong, lanjutkan ke form konsultasi supaya admin bisa menindaklanjuti. Tanggal resmi terkunci setelah DP tercatat.</p>
+              </div>
+              <div class="panel">
+                <h3>Cek ketersediaan tanggal</h3>
+                <p class="small muted" style="margin:4px auto 16px; max-width:440px">Satu tim kami menangani maksimal satu acara All In per hari, jadi tanggal yang sudah terkunci acara lain akan ditandai penuh beserta tanggal alternatif terdekat.</p>
+                <label class="flabel" for="dateInput">Tanggal acara</label>
+                <input type="date" id="dateInput" />
+                <div class="btnrow">
+                  <button class="btn btn-forest" id="btnCheckDate">Cek ketersediaan</button>
+                </div>
+                <div class="result-box" id="dateResult"></div>
+                <p class="small muted" style="margin-top:16px">Hari Senin–Kamis kami beri label tanggal sepi karena biasanya lebih longgar.</p>
+              </div>
+              <div class="date-cta">
+                <a class="btn btn-bronze" id="btnToConsult" href="form-konsultasi.html">Lanjut ke Form Konsultasi</a>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer bersama: components/footer.js — ubah footer cukup di file itu -->
+    <div data-component="footer"></div>
+
+    <!-- Modal layanan, lightbox, toast: components/overlays.js -->
+    <div data-component="overlays"></div>
+
+    <script src="components/header.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="components/overlays.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="assets/img/logo.jpg" />
+    <title>Galeri — Sehari Organize</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body data-page="galeri">
+
+    <!-- Header bersama: components/header.js (navbar + sidebar mobile) -->
+    <div data-component="header"></div>
+
+    <main>
+<!-- ================= GALERI ================= -->
+      <div class="view active" id="view-galeri">
+        <div class="wrap">
+          <section class="page-top">
+            <div class="sect-head">
+              <span class="eyebrow">Galeri</span>
+              <h2>Galeri <em>acara</em></h2>
+              <p>Dokumentasi acara yang pernah kami dampingi di Pontianak dan sekitarnya — dari akad, resepsi, sampai paket All In. Ketuk foto untuk melihatnya lebih besar.</p>
+            </div>
+            <div class="gallery-toolbar">
+              <span class="gallery-count" id="galleryCount"></span>
+              <span class="small muted">Pontianak &amp; sekitarnya</span>
+            </div>
+            <div class="gallery-grid" id="galleryGrid"></div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer bersama: components/footer.js — ubah footer cukup di file itu -->
+    <div data-component="footer"></div>
+
+    <!-- Modal layanan, lightbox, toast: components/overlays.js -->
+    <div data-component="overlays"></div>
+
+    <script src="components/header.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="components/overlays.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
